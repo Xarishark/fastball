@@ -15,7 +15,8 @@
                         "nsp"
                     ],
                     "requires": [
-                        "keys"
+                        "keys",
+                        "title-keys"
                     ]
                 }
             ]
@@ -31,7 +32,8 @@
                         "nsp"
                     ],
                     "requires": [
-                        "keys"
+                        "keys",
+                        "title-keys"
                     ]
                 }
             ]
@@ -40,6 +42,21 @@
             "id": "keys",
             "label": "Nintendo Switch prod.keys",
             "role": "key",
+            "formats": [
+                {
+                    "type": "file",
+                    "extensions": [
+                        "keys"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "title-keys",
+            "label": "Nintendo Switch title.keys",
+            "help": "Only needed if your NSPs lack their tickets.",
+            "role": "key",
+            "optional": true,
             "formats": [
                 {
                     "type": "file",
@@ -63,6 +80,7 @@
             "{input:update}",
             "--keys",
             "{input:keys}",
+            "--titlekeys={input:title-keys}",
             "--dest",
             "{install}/MLBTS",
             "--launcher"
