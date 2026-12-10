@@ -6,9 +6,15 @@
     "inputs": [
         {
             "id": "base",
-            "label": "Your MLB The Show 26 game (base NSP)",
+            "label": "Your MLB The Show 26 game (.nup, or the base .nsp with keys)",
             "role": "game",
             "formats": [
+                {
+                    "type": "file",
+                    "extensions": [
+                        "nup"
+                    ]
+                },
                 {
                     "type": "file",
                     "extensions": [
@@ -76,10 +82,8 @@
             "installer",
             "--base",
             "{input:base}",
-            "--update",
-            "{input:update}",
-            "--keys",
-            "{input:keys}",
+            "--update={input:update}",
+            "--keys={input:keys}",
             "--titlekeys={input:title-keys}",
             "--dest",
             "{install}/MLBTS",
