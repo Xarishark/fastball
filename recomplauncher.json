@@ -29,9 +29,15 @@
         },
         {
             "id": "update",
-            "label": "The 1.0.20 or 1.0.15 update (NSP)",
+            "label": "The 1.0.20 or 1.0.15 update (.nup, or .nsp with keys)",
             "role": "update",
             "formats": [
+                {
+                    "type": "file",
+                    "extensions": [
+                        "nup"
+                    ]
+                },
                 {
                     "type": "file",
                     "extensions": [
